@@ -26,6 +26,7 @@ supachat-app/
 │   └── deploy.yml
 │
 └── README.md
+
 🎨 2. FRONTEND (React / Next.js)
 ✅ Features to implement:
 Chat UI
@@ -42,11 +43,13 @@ const res = await fetch("/api/query", {
   method: "POST",
   body: JSON.stringify({ query }),
 });
+
 🧠 3. BACKEND (FastAPI recommended)
 🔧 Setup:
 mkdir backend
 cd backend
 pip install fastapi uvicorn supabase
+
 ✅ Features:
 MCP query translator
 Supabase integration
